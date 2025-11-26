@@ -1,0 +1,73 @@
+# Node dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+.vite/
+
+# Local env files
+.env
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Compiled output
+*.tsbuildinfo
+
+# Misc caches
+.cache/
+.parcel-cache/
+
+# Lock files (optional - remove if you need to commit a lockfile for reproducible builds)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Optional secrets
+*.pem
+*.key
+
+# Vite SSR / temporary files
+.svelte-kit/
+.nuxt/
+.next/
+
+# Yarn PnP
+.pnp.cjs
+.pnp.js
+
+# Storybook cache
+.storybook/
+
+# JetBrains IDEs
+*.iml
+.idea/
+
+# Windows image file cache
+Thumbs.db
+
+# Additional
+.DS_Store
+
+# End of file

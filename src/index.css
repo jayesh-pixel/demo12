@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --bg: #0a0a0a;
+}
+
+html,body,#root{
+  height:100%;
+}
+
+body{
+  @apply bg-[var(--bg)] text-white antialiased;
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+/* subtle glass for hero */
+.hero-overlay{
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+}
+
+/* smooth scroll behavior */
+html { scroll-behavior: smooth; }
